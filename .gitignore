@@ -1,0 +1,22 @@
+# Ignore database config with credentials
+config/db.php
+
+# macOS
+.DS_Store
+
+# Logs and temp files
+*.log
+/tmp/
+
+# PHP dependencies
+vendor/
+
+# Node
+node_modules/
+
+# IDEs
+.vscode/
+.idea/
+
+# PHP built-in server log
+/tmp/php-server.log
